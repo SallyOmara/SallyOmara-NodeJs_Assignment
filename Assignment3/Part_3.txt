@@ -1,0 +1,57 @@
+/*============= Assignment 3 =============*/
+/*============= Part 3: Node Internals =============*/
+
+// Question 1 : What is the Node.js Event Loop?
+
+// Answer:
+// The Event Loop is the part of Node.js that keeps checking for tasks to run.
+// It allows Node.js to handle many requests at the same time without waiting.
+// It runs tasks like callbacks, promises, and timers when the system is ready.
+
+/*=============================*/
+
+// Question 2 : What is Libuv and What Role Does It Play in Node.js?
+
+// Answer:
+// Libuv is a library used by Node.js to handle asynchronous operations.
+// It helps with things like reading files, timers, and network requests.
+// It also helps Node.js run tasks without blocking the main code.
+
+/*=============================*/
+
+// Question 3 : How Does Node.js Handle Asynchronous Operations Under the Hood?
+
+// Answer:
+// When Node.js sees an async task, it does not wait for it to finish.
+// Instead, it sends the task to Libuv or the system.
+// Once the task is done, the result is added to a queue.
+// The Event Loop then picks it up and runs the callback.
+
+/*=============================*/
+
+// Question 4 : What is the Difference Between the Call Stack, Event Queue, and Event Loop in Node.js?
+
+// Answer:
+// The Call Stack runs the current code line by line.
+// The Event Queue stores finished async tasks waiting to be executed.
+// The Event Loop moves tasks from the queue to the stack when it is free.
+
+/*=============================*/
+
+// Question 5 : What is the Node.js Thread Pool and How to Set the Thread Pool Size?
+
+// Answer:
+// The Thread Pool is used for heavy tasks that take time.
+// These tasks run in the background so the app does not freeze.
+// By default, it has 4 threads, and the size can be changed if needed.
+
+/*=============================*/
+
+// Question 6 : How Does Node.js Handle Blocking and Non-Blocking Code Execution?
+
+// Answer:
+// Blocking code stops the program until the task finishes.
+// Non-blocking code allows the program to continue running.
+// Node.js prefers non-blocking code to stay fast and responsive.
+
+/*=======================================*/
